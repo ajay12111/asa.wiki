@@ -1,0 +1,2 @@
+[sumadhura](http://www.sumadhuragroup.com/)offers 1,2,3,4 BHK Luxury Apartments with Modern amenities Around Whitefield and Hosa Road in Bangalore and Gachibowli Hyderabad. With over a decade of experience in the real estate sector, Sumadhura Group has established itself as a premier residential property developer in the country with significant presence in the metropolitan city of Bangalore.
+![](http://www.sumadhuragroup.com/apartments-projects/bangalore/whitefield/ongoing/)
